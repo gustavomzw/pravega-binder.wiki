@@ -2,6 +2,6 @@
 
 ## Testing using AWS ECS
 
-'''bash
+```shell script
 ecs-cli configure --cluster pravega --default-launch-type FARGATE --config-name pravega --region us-west-2
-'''
+```
